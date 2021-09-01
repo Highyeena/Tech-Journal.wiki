@@ -9,22 +9,22 @@
 Binary #1101 = D in hexadecimal (13 in Decimal)
 
 _________
-F= 1 1 1 1|
-E= 1 1 1 0|
-D= 1 1 0 1|
-C= 1 1 0 0|
-B= 1 0 1 1|
-A= 1 0 1 0|
-9= 1 0 0 1|
-8= 1 0 0 0|
-7= 0 1 1 1| Hexadecimal to Binary Converter (First 15 numbers)
-6= 0 1 1 0|
-5= 0 1 0 1|
-4= 0 1 0 0|
-3= 0 0 1 1|
-2= 0 0 1 0|
-1= 0 0 0 1|
-0= 0 0 0 0|
+* F= 1 1 1 1|
+*E= 1 1 1 0|
+*D= 1 1 0 1|
+*C= 1 1 0 0|
+*B= 1 0 1 1|
+*A= 1 0 1 0|
+*9= 1 0 0 1|
+*8= 1 0 0 0|
+*7= 0 1 1 1| Hexadecimal to Binary Converter (First 15 numbers)
+*6= 0 1 1 0|
+*5= 0 1 0 1|
+*4= 0 1 0 0|
+*3= 0 0 1 1|
+*2= 0 0 1 0|
+*1= 0 0 0 1|
+*0= 0 0 0 0|
 ________
 
 https://www.asciitable.com/ (Entire ASCII number system)
