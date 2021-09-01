@@ -8,7 +8,7 @@
 
 Binary #1101 = D in hexadecimal (13 in Decimal)
 
-  _________
+_________
 F= 1 1 1 1|
 E= 1 1 1 0|
 D= 1 1 0 1|
@@ -25,7 +25,7 @@ A= 1 0 1 0|
 2= 0 0 1 0|
 1= 0 0 0 1|
 0= 0 0 0 0|
-  ---------
+________
 
 https://www.asciitable.com/ (Entire ASCII number system)
 
