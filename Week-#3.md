@@ -17,8 +17,8 @@
 * ROM (Read-only memory) = can store data even when there is no power going through it (cannot be switched out like RAM however)
 Two types of RAM = Dynamic RAM (DRAM) and Static RAM (SRAM)
 DRAM is slower than SRAM because DRAM has to be refreshed periodically to keep the data intact
-> DRAM = RAM sticks found on the motherboard
-> SRAM (also referred to as cache memory) = stored in the processor and holds the most frequently used data
+*  DRAM = RAM sticks found on the motherboard
+*  SRAM (also referred to as cache memory) = stored in the processor and holds the most frequently used data
 
 *  Synchronous DRAM (SDRAM) = places new address into memory before the prior retrieval cycle completes. Synchronizes with the CPU clock for faster operation
 *  DDR (double data rate) RAM = uses SDRAM and transmits data twice as fast by using both the rising and falling edge of the clock
