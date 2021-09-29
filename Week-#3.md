@@ -20,9 +20,9 @@ DRAM is slower than SRAM because DRAM has to be refreshed periodically to keep t
 > DRAM = RAM sticks found on the motherboard
 > SRAM (also referred to as cache memory) = stored in the processor and holds the most frequently used data
 
-> Synchronous DRAM (SDRAM) = places new address into memory before the prior retrieval cycle completes. Synchronizes with the CPU clock for faster operation
-> DDR (double data rate) RAM = uses SDRAM and transmits data twice as fast by using both the rising and falling edge of the clock
-> DDR2, DDR3(L), DDR4(L) = faster versions of DDR that operate with less voltage than the previous model. DDR4L is the latest and best model so far. Newer models are not compatible with older models (DDR4 does not work with DDR3 or DDR2).
+*  Synchronous DRAM (SDRAM) = places new address into memory before the prior retrieval cycle completes. Synchronizes with the CPU clock for faster operation
+*  DDR (double data rate) RAM = uses SDRAM and transmits data twice as fast by using both the rising and falling edge of the clock
+*  DDR2, DDR3(L), DDR4(L) = faster versions of DDR that operate with less voltage than the previous model. DDR4L is the latest and best model so far. Newer models are not compatible with older models (DDR4 does not work with DDR3 or DDR2).
 
 * Heat Spreader = metal placed on the outside of the memory stick to divert heat away from the memory
 
