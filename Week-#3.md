@@ -1,4 +1,4 @@
-### Memory Management
+## Memory Management
 
 **Partitioning** = sectioning out memory to allow for multitasking and multi-programming (handled by the OS)
 * **Fixed Partitioning** = physical memory is partitioned for processes to be assigned to (can be equal or variable sizes) (causes internal fragmentation)
@@ -26,7 +26,7 @@ DRAM is slower than SRAM because DRAM has to be refreshed periodically to keep t
 
 * Heat Spreader = metal placed on the outside of the memory stick to divert heat away from the memory
 
-### Memory Features
+## Memory Features
 
 (DIFFERENT MOTHERBOARDS SUPPORT DIFFERENT FEATURES)
 * Parity = method that checks data accuracy
@@ -37,7 +37,7 @@ DRAM is slower than SRAM because DRAM has to be refreshed periodically to keep t
 * Dual-voltage memory = can operate at a lower voltage level so less heat is produced
 * Extreme-memory profile = allows the BIOS to configure voltage and timing (overclocking RAM)
 
-### Disk Caching
+## Disk Caching
 
 > Virtual Memory(VM) uses the hard drive as RAM allowing for multiple large applications to run simultaneously
 > VM is dynamic and increases/decreases as needed
