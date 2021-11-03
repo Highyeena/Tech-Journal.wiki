@@ -23,7 +23,7 @@ Main storage is not able to store all of the programs and data we normally store
 
 ### Disk Space Management
 
-#### **Free Space List** = 
+#### **Free Space List**
 > * **Bit Map/Bit Vector** = disk blocks are represented by bits (1 for full, 0 for empty). Inefficient for today's hardware
 > * **Linked List** = free space blocks point to the next free block and the last free block points to NULL
 > * **Free Sequence List** = Points to the first block in a contiguous sequence and records the number of free blocks afterward
