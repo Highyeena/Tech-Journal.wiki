@@ -43,3 +43,27 @@ Disks perform a bunch of I/O requests and scheduling helps sort them for increas
 * Circular Scan (C-Scan) = head moves from one end of the disk to the other end while servicing requests, after it returns to the beginning without servicing requests
 * Circular-Look (C-Look) = Goes as far as the last request and then reverses direction without going to the end of the disk
 
+## Readings
+
+### Storage Devices
+
+* Hard drives usually connect to a USB, IEEE 1394 (FireWire), eSATA, or eSATAp port
+* Hard drives contain multiple platters and each platter holds data on both sides (Also have two read/write heads)
+* Data is written with electromagnetism (heads do not touch the platter)
+* Magnetic hard drives contain 2 motors, one for the platter and one for the read/write heads. The RPM of these differ from different hard drives (faster RPM = faster read/write speeds and more expensive
+* Head Crash = the read/write head touches the platter, causing data corruption. It is important to backup data as hard drive failures are inevitable
+
+* SSDs use flash memory, eliminating the problem with hard drives having moving parts. (This also makes them quieter, faster, lightweight, and long-lasting). Writing takes longer than reading.
+
+* **Write Amplification** = the minimum amount of store space affected by a write request. (SSDs need to perform an erase function before writing to memory such as a 128kb block being erased before a 4kb file is stored)
+
+* **Wear Leveling** = technique to to erase and write data using all the memory blocks instead of the same ones.
+
+* SSDs use NAND structure (1 bit = no data, 0 bit = data present). NAND flash memory retains the data even when the device is powered off.
+> SLC (Single-Level Memory Cell) = 1 bit per memory cell (faster transfer speeds, more expensive)
+> MLC (Multi-Level Memory Cell) = multiple bits per memory cell (slower transfer speeds, cheaper)
+
+SSHD = Combination of a SSD and a Hard Drive (cheaper than SSDs while also having large quantities of storage and a small amount of fast storage)
+
+* Interface = set of rules that govern how the hard drive operates (Integrated Drive Electronics (IDE) and Enhanced IDE (EIDE) are the most common)
+
