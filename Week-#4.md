@@ -67,3 +67,12 @@ SSHD = Combination of a SSD and a Hard Drive (cheaper than SSDs while also havin
 
 * Interface = set of rules that govern how the hard drive operates (Integrated Drive Electronics (IDE) and Enhanced IDE (EIDE) are the most common)
 
+* Cluster = smallest space that is used for a file (made up of sectors)
+* Sector = place where data is stored on a hard drive platter (made up of 512 bytes)
+* Cylinder = a set of tracks (rings on the hard drive platter) that are at the same position on each platter
+
+Fault Tolerance = ability to function after a system/hardware failure
+
+RAID (Redundant array of independent disks) = reading and writing on multiple hard drives in order to store larger files, improve performance and fault tolerance
+
+ 
