@@ -8,7 +8,7 @@
 
 * Technicians create, delete, and move files/folders. These tasks need to be done quickly, without error. They also need to know what file/folder to manipulate, where they are located, and where they should end up
 * Drives are represented by a letter followed by a colon
-* Every filename is given an extension to determine the file type. These come at the end of the file name and is separated by a period (EX. text_file**txt**)
+* Every filename is given an extension to determine the file type. These come at the end of the file name and is separated by a period (EX. text_file.**txt**)
 
 ### Windows Control Panel Utilities
 
