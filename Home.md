@@ -1,1 +1,1 @@
-Welcome to the Tech-Journal wiki!
+System Fundamentals Tech Journal
