@@ -64,6 +64,8 @@
 * Blocks can be different sizes (depends on hardware/software/applications)
 * Determining the right block size is important in the system to make sure the system is able to handle all information processed.
 
+## Serial and Parallel Transmission
+
 ### Serial Transmission
 
 * Data-bit goes between two computers (bi-direction)
